@@ -1,0 +1,3 @@
+# UntukKita Sidoarjo - COVID Team
+
+Selamat datang di Wikia UntukKita Sidoarjo - COVID Team. Wikia ini berisi penjelasan menyeluruh terkait proses development maupun arsitektur sistem yang digunakan di projek ini. Mengapa kami menggunakan wikia? Karena kami ingin menghilangkan gap antara tim pengembangan utama dengan para kontirbutor diluar tim Utama dengan adanya prinsip Single Source of Truth "SSOT"
